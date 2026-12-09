@@ -1,4 +1,4 @@
 {
-  "origins": ["https://stratolark.dev"],
+  "origins": ["https://stratolark.dev","https://stratolark.cl"],
   "originsRegex": ["^http://localhost:[0-9]+$"]
 }
